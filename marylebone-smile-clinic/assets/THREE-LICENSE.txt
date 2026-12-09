@@ -1,0 +1,1 @@
+The adjacent vendored Three.js module includes its inline MIT/SPDX license header. https://github.com/mrdoob/three.js/blob/r160/LICENSE

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860"><title>The assessment gallery, concept art by Veloce</title><defs>
+ <linearGradient id="background" x2="1" y2="1"><stop stop-color="#102b40"/><stop offset="1" stop-color="#3e5b6e"/></linearGradient><linearGradient id="p" y2="1"><stop stop-color="#9dafad"/><stop offset="1" stop-color="#3c596e"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#f4e7c5" stop-opacity=".88"/><stop offset="1" stop-color="#f4e7c5" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" width="7" height="9" patternUnits="userSpaceOnUse"><path d="M0 8.5H7" stroke="#fff" stroke-opacity=".12" stroke-width=".35"/></pattern>
+ </defs><path d="M0 0H1440V860H0z" fill="url(#background)"/><path d="M0 654L362 492H1110L1440 654V860H0z" fill="url(#p)"/>
+ <ellipse cx="1104" cy="372" rx="350" ry="359" fill="url(#halo)" opacity=".48"/>
+ <path d="M460 523V165Q460 80 565 80H1190Q1290 80 1290 180V558L1183 616H460z" fill="#d0dacd"/>
+ <path d="M482 544V188Q482 110 571 110H1172Q1256 110 1256 191V550L1168 587H482z" fill="#29485e"/>
+ <path d="M498 559V206Q498 130 586 130H1154Q1235 130 1235 208V557L1151 584H498z" fill="url(#background)"/>
+ <path d="M523 556V231Q523 158 601 158H1117Q1197 158 1197 229V558z" fill="#9dafad"/>
+ <path d="M551 556V248Q551 184 618 184H1093Q1172 185 1172 250V558z" fill="#829ca8" opacity=".78"/>
+ <path d="M570 556V265Q570 212 638 212H1074Q1150 212 1150 268V558z" fill="url(#background)"/>
+ <path d="M576 558H1152L1262 621H436z" fill="#d4c7a9" opacity=".32"/>
+ <path d="M0 815L845 532M344 860L871 567M670 860L933 597M1176 860L1054 595M1439 806L1142 594" stroke="#cee4e8" stroke-opacity=".13" stroke-width="2"/>
+ <path d="M0 0H1440V860H0z" fill="url(#grain)" opacity=".52"/><path d="M0 350H1440M0 365H1440" stroke="#e0e8db" stroke-opacity=".14"/></svg>

@@ -1,0 +1,3 @@
+const d=document,mb=d.querySelector('[data-menumobile]');mb?.addEventListener('click',()=>{const nav=d.getElementById('main-menu'),open=nav.classList.toggle('open');mb.setAttribute('aria-expanded',String(open));});
+d.querySelectorAll('.sub-toggle').forEach(b=>b.onclick=()=>{const li=b.closest('li');const opening=!li.classList.contains('open');d.querySelectorAll('.tabs>li.open').forEach(e=>{e.classList.remove('open');e.querySelector('button')?.setAttribute('aria-expanded','false')});if(opening){li.classList.add('open');b.setAttribute('aria-expanded','true');}});
+d.addEventListener('keydown',e=>{if(e.key==='Escape')d.querySelectorAll('.tabs>li.open').forEach(x=>{x.classList.remove('open');x.querySelector('button')?.setAttribute('aria-expanded','false')})});
